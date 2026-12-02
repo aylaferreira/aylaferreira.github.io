@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayla Ferreira</title>
+<meta name="description" content="Portfólio de Ayla Ferreira, repórter em Belém (PA). Reportagens sobre ciência, cultura e cidades no O Liberal, na Agência Pará e em projetos da UFPA.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ayla Ferreira, jornalista">
+<meta property="og:description" content="Repórter em Belém, no Pará. Reportagens sobre ciência, cultura e cidades.">
+<meta property="og:image" content="imagens/compartilhar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235b1f4e'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='white'%3EAF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<style>
+/* VOICE   calma e editorial: o portfólio de uma repórter, sem ruído
+   IDEA    a primeira página de um jornal pequeno: manchete com foto, chamadas e arquivo
+   PICTURE o retrato de Ayla à beira do rio, grande; depois, as fotos das próprias matérias
+   COLOUR  papel branco, tinta quente, açaí #5b1f4e como único acento, rio #7a5b40 nas capas sem foto
+   TYPE    Newsreader (títulos e leitura) + Schibsted Grotesk (navegação e metadados)
+   LAYOUT  laptop: foto 5/12 + nome e apresentação 7/12; destaques 1 + 2; arquivo em 3 colunas.
+           celular: nome, foto sangrando, apresentação; tudo em uma coluna */
+:root{color-scheme:light;--papel:#fff;--tinta:#1d1a17;--grafite:#5f5953;--linha:#e6e1db;--acai:#5b1f4e;--acai-claro:#f5edf3;--rio:#7a5b40;--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--max:1240px;--gut:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.6 var(--serif);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:500}
+:focus-visible{outline:2px solid var(--acai);outline-offset:3px}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pular{position:absolute;left:-9999px;top:8px;z-index:20;background:var(--tinta);color:#fff;padding:10px 14px;font:500 15px var(--sans)}
+.pular:focus{left:16px}
+.ico{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.miolo{max-width:calc(var(--max) + 2 * var(--gut));margin:0 auto;padding-inline:var(--gut)}
+
+/* navegação */
+.topo{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.topo .miolo{height:62px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.marca{font:600 21px/1 var(--serif);letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.topo nav{display:flex;gap:clamp(14px,2.6vw,34px);font:500 15px/1 var(--sans)}
+.topo nav a{text-decoration:none;padding:14px 0}
+.topo nav a:hover{color:var(--acai);text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:1px}
+
+/* abertura */
+.hero{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,13fr);grid-template-areas:"foto nome" "foto texto";grid-template-rows:auto 1fr;column-gap:clamp(24px,5.5vw,84px);padding-block:clamp(24px,4vw,56px) clamp(48px,7vw,104px)}
+.retrato{grid-area:foto;position:relative;width:100%;min-height:clamp(420px,46vw,700px);overflow:hidden;background:#cfc8bd}
+.retrato img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero h1{grid-area:nome;font-size:clamp(56px,8.6vw,124px);line-height:.92;letter-spacing:-.035em;padding-top:4px}
+.hero h1 span{display:block}
+.apres{grid-area:texto;display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding-top:clamp(20px,3vw,40px)}
+.disp{display:inline-flex;align-items:center;gap:10px;font:500 15px/1.2 var(--sans);color:var(--acai);background:var(--acai-claro);border-radius:999px;padding:9px 14px;margin-bottom:22px}
+.disp::before{content:"";width:8px;height:8px;border-radius:50%;background:#2f8a5b}
+.lead{font-size:clamp(22px,2.3vw,30px);line-height:1.3;letter-spacing:-.01em;max-width:24ch;text-wrap:balance}
+.comp{font:400 16.5px/1.55 var(--sans);color:var(--grafite);margin-top:16px;max-width:44ch}
+.rot{font:500 14px/1.3 var(--sans);color:var(--grafite);margin-bottom:8px}
+.veiculos{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:4px 26px;font:500 clamp(19px,1.8vw,24px)/1.35 var(--serif)}
+.contatos{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:18px;font:500 15.5px/1.2 var(--sans)}
+.contatos a{display:inline-flex;align-items:center;gap:9px;min-height:44px;color:var(--acai);text-decoration:none;overflow-wrap:anywhere}
+.contatos a:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* seções */
+.secao{padding-block:clamp(44px,6vw,88px)}
+.secao+.secao{border-top:1px solid var(--linha)}
+.tit{font-size:clamp(34px,4.2vw,52px);line-height:1.05;letter-spacing:-.025em;margin-bottom:clamp(22px,3vw,36px)}
+
+/* cartões */
+.cartao{position:relative;display:flex;flex-direction:column}
+.capa{position:relative;overflow:hidden;aspect-ratio:3/2;background:var(--rio);margin-bottom:16px}
+.capa img{width:100%;height:100%;object-fit:cover}
+.rotulo-capa{display:none}
+.sem-imagem .rotulo-capa{display:flex;position:absolute;inset:0;align-items:flex-end;padding:clamp(16px,2vw,24px);color:#fff;font:500 clamp(28px,3.2vw,44px)/1 var(--serif);letter-spacing:-.025em}
+.tipo-video{background:var(--tinta)}
+.tipo-audio{background:var(--acai)}
+.selo{position:absolute;left:12px;top:12px;display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--tinta);font:500 13px/1 var(--sans);padding:7px 11px 7px 9px;border-radius:999px}
+.selo .ico{width:15px;height:15px}
+.meta{display:flex;flex-wrap:wrap;gap:2px 14px;font:500 14px/1.35 var(--sans);color:var(--grafite)}
+.meta .veic{color:var(--acai);font-weight:600}
+.meta time{white-space:nowrap}
+.cartao h3{font-size:21px;line-height:1.22;letter-spacing:-.01em;margin-top:8px;text-wrap:balance}
+.cartao h3 a{text-decoration:none}
+.cartao h3 a::after{content:"";position:absolute;inset:0}
+.cartao:hover h3 a,.cartao h3 a:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.cartao:has(a:focus-visible){outline:2px solid var(--acai);outline-offset:6px}
+.cartao h3 a:focus-visible{outline:none}
+.fina{color:var(--grafite);font-size:16.5px;line-height:1.5;margin-top:8px}
+.nota{font:400 13.5px/1.45 var(--sans);color:var(--grafite);margin-top:10px}
+
+/* destaques */
+.principal{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(22px,3.6vw,52px);align-items:center}
+.principal .capa{margin-bottom:0}
+.principal h3{font-size:clamp(28px,3.1vw,40px);line-height:1.1;letter-spacing:-.02em}
+.principal .fina{font-size:clamp(17px,1.5vw,20px);color:var(--tinta);margin-top:14px}
+.secundarios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3.4vw,48px) clamp(20px,3.4vw,48px);margin-top:clamp(36px,4.6vw,64px)}
+.secundarios .capa{aspect-ratio:16/9}
+.secundarios h3{font-size:clamp(22px,2.1vw,27px);line-height:1.16}
+
+/* arquivo + filtros */
+.cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 28px;margin-bottom:clamp(26px,3.4vw,40px)}
+.cab .tit{margin-bottom:0}
+.filtros{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 15px/1 var(--sans);min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--linha);background:#fff;color:var(--tinta);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip:hover{border-color:var(--tinta)}
+.chip span{color:var(--grafite);font-weight:400;font-variant-numeric:tabular-nums}
+.chip[aria-pressed="true"]{background:var(--acai);border-color:var(--acai);color:#fff}
+.chip[aria-pressed="true"] span{color:rgba(255,255,255,.78)}
+.grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,56px) clamp(20px,2.6vw,36px)}
+.grade.anima .cartao{animation:surge .35s ease both}
+@keyframes surge{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.mais{margin-top:44px;font:500 15px/1 var(--sans);min-height:46px;padding:0 22px;border-radius:999px;border:1px solid var(--tinta);background:#fff;color:var(--tinta);cursor:pointer}
+.mais:hover{background:var(--tinta);color:#fff}
+
+/* sobre */
+.sobre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px)}
+.bio p{font-size:19px;line-height:1.65;max-width:34em}
+.bio p+p{margin-top:1em}
+.sub{font:600 15px/1.3 var(--sans);color:var(--grafite);margin-bottom:6px}
+.traj{list-style:none;padding:0}
+.traj li{display:grid;grid-template-columns:8.6em minmax(0,1fr);gap:4px 22px;padding:22px 0;border-top:1px solid var(--linha)}
+.per{font:500 15px/1.55 var(--sans);color:var(--grafite);white-space:nowrap;font-variant-numeric:tabular-nums}
+.lugar{font:600 23px/1.25 var(--serif);letter-spacing:-.01em}
+.cargo{font:500 15px/1.4 var(--sans);color:var(--acai);margin-top:4px}
+.desc{font-size:17px;line-height:1.55;margin-top:8px}
+.formacao{border-top:1px solid var(--linha);padding-top:22px;margin-top:6px}
+.formacao p:last-child{font-size:17px;line-height:1.55}
+
+/* contato */
+.contato{background:var(--acai);color:#fff}
+.contato .miolo{padding-block:clamp(52px,7vw,104px) 28px}
+.contato-grade{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:22px clamp(28px,6vw,96px);align-items:end}
+.contato .tit{margin-bottom:14px}
+.frase{font-size:19px;line-height:1.5;color:rgba(255,255,255,.86);max-width:26em}
+.email-grande{display:inline-block;font:500 clamp(25px,3.8vw,48px)/1.12 var(--serif);letter-spacing:-.02em;color:#fff;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:9px;overflow-wrap:anywhere}
+.botoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.botao{font:500 15px/1 var(--sans);min-height:46px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;display:inline-flex;align-items:center;gap:9px;text-decoration:none;cursor:pointer}
+.botao:hover{background:#fff;color:var(--acai);border-color:#fff}
+.contato :focus-visible{outline-color:#fff}
+.assina{margin-top:clamp(56px,7vw,96px);padding-top:20px;border-top:1px solid rgba(255,255,255,.22);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;font:400 13.5px/1.5 var(--sans);color:rgba(255,255,255,.76)}
+.erro{margin:24px 0 0;padding:16px 18px;border:1px solid #c9a7a1;background:#fbf1ef;font:500 15px/1.5 var(--sans)}
+
+@media (max-width:960px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){
+  .principal{grid-template-columns:minmax(0,1fr)}
+  .principal .capa{margin-bottom:4px}
+  .sobre,.contato-grade{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"nome" "foto" "texto";grid-template-rows:auto;padding-top:22px}
+  .hero h1{margin-bottom:22px}
+  .retrato{margin-inline:calc(var(--gut) * -1);width:auto;min-height:0;max-height:78svh;aspect-ratio:4/5}
+  .retrato img{object-position:50% 24%}
+  .apres{padding-top:24px}
+  .secundarios,.grade{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:480px){
+  .topo .miolo{height:56px;gap:10px}
+  .marca{font-size:18px}
+  .topo nav{gap:14px;font-size:14.5px}
+  .traj li{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:340px){.marca{display:none}.topo .miolo{justify-content:flex-end}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grade.anima .cartao{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.3v.2M11.8 17v-6.5M11.8 13.4c0-1.7 1-2.9 2.4-2.9s2.3 1 2.3 2.8V17"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4.6 19.4 5.7 16A8 8 0 1 1 8.4 18.5z"/><path d="M9.3 8.7c.3 2.6 2.3 4.8 5.1 5.5l1-1.2-1.6-.9-.8.8a5 5 0 0 1-2.5-2.5l.8-.8-.9-1.6z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8v.1"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.8v12.4l10-6.2z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-som" viewBox="0 0 24 24"><path d="M4 11v3M8 7.5v10M12 4.5v15M16 8v8M20 10.5v4"/></symbol>
+  <symbol id="i-rev" viewBox="0 0 24 24"><path d="M3.5 5.5H10A2 2 0 0 1 12 7.5v11.5a1.5 1.5 0 0 0-1.5-1.5h-7zM20.5 5.5H14a2 2 0 0 0-2 2v11.5a1.5 1.5 0 0 1 1.5-1.5h7z"/></symbol>
+  <symbol id="i-copiar" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5V6A1.5 1.5 0 0 0 14 4.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></symbol>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="miolo">
+    <a class="marca" href="#inicio" id="marca">Ayla Ferreira</a>
+    <nav aria-label="Seções">
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="miolo hero" id="inicio" aria-label="Apresentação">
+    <h1 id="nome"><span>Ayla</span><span>Ferreira</span></h1>
+    <figure class="retrato"><img id="foto" src="imagens/ayla-ferreira.jpg" alt="Ayla Ferreira" width="960" height="1200" fetchpriority="high"></figure>
+    <div class="apres">
+      <div>
+        <p class="disp" id="disp" hidden></p>
+        <p class="lead" id="lead"></p>
+        <p class="comp" id="comp"></p>
+      </div>
+      <div>
+        <p class="rot">Publicado em</p>
+        <ul class="veiculos" id="veiculos"></ul>
+        <ul class="contatos" id="contatos-hero"></ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="miolo">
+    <section class="secao" id="destaques" aria-labelledby="t-destaques">
+      <h2 class="tit" id="t-destaques">Destaques</h2>
+      <div id="lista-destaques"></div>
+    </section>
+
+    <section class="secao" id="trabalhos" aria-labelledby="t-trabalhos">
+      <div class="cab">
+        <h2 class="tit" id="t-trabalhos">Trabalhos</h2>
+        <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tipo"></div>
+      </div>
+      <p class="sr" id="status" aria-live="polite"></p>
+      <div class="grade" id="grade"></div>
+      <button class="mais" id="mais" type="button" hidden>Ver mais</button>
+    </section>
+
+    <section class="secao sobre" id="sobre" aria-labelledby="t-sobre">
+      <div class="bio">
+        <h2 class="tit" id="t-sobre">Sobre</h2>
+        <div id="bio"></div>
+      </div>
+      <div>
+        <h3 class="sub">Trajetória</h3>
+        <ol class="traj" id="trajetoria"></ol>
+        <div class="formacao" id="formacao" hidden>
+          <h3 class="sub">Formação</h3>
+          <p id="formacao-texto"></p>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="contato" id="contato" aria-labelledby="t-contato">
+  <div class="miolo">
+    <div class="contato-grade">
+      <div>
+        <h2 class="tit" id="t-contato">Contato</h2>
+        <p class="frase" id="frase"></p>
+      </div>
+      <div>
+        <a class="email-grande" id="email-grande" href="#contato"></a>
+        <div class="botoes" id="botoes"></div>
+      </div>
+    </div>
+    <p class="assina"><span>© <span id="ano">2026</span> <span id="assina-nome">Ayla Ferreira</span></span><span>Imagens das matérias: reprodução dos veículos de origem.</span></p>
+  </div>
+</footer>
+
+<script src="conteudo.js"></script>
+<script>
+{
+  const P = typeof PERFIL !== "undefined" ? PERFIL : null;
+  const L = typeof TRABALHOS !== "undefined" && Array.isArray(TRABALHOS) ? TRABALHOS : null;
+  const $ = (s) => document.querySelector(s);
+  const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const seguro = (u) => {
+    u = String(u ?? "").trim();
+    if (!u) return "";
+    if (/^https?:\/\//i.test(u)) return u;
+    if (!/^[a-z][a-z0-9+.-]*:/i.test(u) && /^[\w\-./%]+$/.test(u)) return u;
+    return "";
+  };
+  const ico = (id) => `<svg class="ico" aria-hidden="true"><use href="#i-${id}"/></svg>`;
+  const MESES = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
+  const dataBR = (d) => {
+    const m = /^(\d{4})(?:-(\d{1,2}))?(?:-(\d{1,2}))?$/.exec(String(d ?? "").trim());
+    if (!m) return "";
+    const mes = m[2] ? MESES[+m[2] - 1] : "";
+    if (!mes) return m[1];
+    return (m[3] ? +m[3] + " " : "") + mes + " " + m[1];
+  };
+  const norm = (s) => String(s || "texto").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+  const TIPOS = {
+    texto:   { filtro: "Textos" },
+    video:   { filtro: "Vídeos",   selo: "Vídeo",   ico: "play" },
+    audio:   { filtro: "Áudios",   selo: "Áudio",   ico: "som" },
+    projeto: { filtro: "Projetos", selo: "Projeto", ico: "rev" },
+  };
+  const emailOk = (e) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(e || "").trim());
+
+  const mostraErro = (msg) => {
+    const p = document.createElement("p");
+    p.className = "erro";
+    p.textContent = msg;
+    $("#inicio .apres > div").prepend(p);
+  };
+
+  /* ---------- abertura ---------- */
+  const contatos = () => {
+    const c = [];
+    if (emailOk(P.email)) c.push({ href: "mailto:" + P.email.trim(), txt: P.email.trim(), ico: "mail" });
+    if (seguro(P.linkedin)) c.push({ href: seguro(P.linkedin), txt: "LinkedIn", ico: "in", fora: true });
+    const zap = String(P.whatsapp || "").replace(/\D/g, "");
+    if (zap) c.push({ href: "https://wa.me/" + zap, txt: "WhatsApp", ico: "zap", fora: true });
+    if (seguro(P.instagram)) c.push({ href: seguro(P.instagram), txt: "Instagram", ico: "ig", fora: true });
+    return c;
+  };
+  const linkContato = (c, classe) =>
+    `<a${classe ? ` class="${classe}"` : ""} href="${esc(c.href)}"${c.fora ? ' target="_blank" rel="noopener"' : ""}>${ico(c.ico)}${esc(c.txt)}${c.fora ? '<span class="sr"> (abre em nova aba)</span>' : ""}</a>`;
+
+  const abertura = () => {
+    const partes = String(P.nome || "").trim().split(/\s+/);
+    if (partes[0]) {
+      $("#nome").innerHTML = `<span>${esc(partes[0])}</span>` + (partes.length > 1 ? `<span>${esc(partes.slice(1).join(" "))}</span>` : "");
+      $("#marca").textContent = P.nome;
+      $("#assina-nome").textContent = P.nome;
+      $("#foto").alt = P.nome;
+    }
+    if (seguro(P.foto)) $("#foto").src = seguro(P.foto);
+    $("#lead").textContent = P.apresentacao || "";
+    $("#comp").textContent = P.complemento || "";
+    if (P.disponibilidade) { $("#disp").textContent = P.disponibilidade; $("#disp").hidden = false; }
+    $("#veiculos").innerHTML = (P.publicadoEm || []).map((v) => `<li>${esc(v)}</li>`).join("");
+    if (!(P.publicadoEm || []).length) $(".rot").hidden = true;
+    $("#contatos-hero").innerHTML = contatos().map((c) => `<li>${linkContato(c)}</li>`).join("");
+  };
+
+  /* ---------- cartões ---------- */
+  const capa = (t) => {
+    const tipo = TIPOS[t.tipo] || TIPOS.texto;
+    const src = seguro(t.imagem);
+    const selo = tipo.selo ? `<span class="selo">${ico(tipo.ico)}${esc(tipo.selo)}${t.duracao ? ", " + esc(t.duracao) : ""}</span>` : "";
+    return `<div class="capa tipo-${t.tipo}${src ? "" : " sem-imagem"}">` +
+      (src ? `<img src="${esc(src)}" alt="" loading="lazy" decoding="async">` : "") +
+      `<span class="rotulo-capa" aria-hidden="true">${esc(t.capa || t.veiculo || t.titulo)}</span>${selo}</div>`;
+  };
+  const cartao = (t, classe) => {
+    const link = seguro(t.link);
+    const titulo = link
+      ? `<a href="${esc(link)}" target="_blank" rel="noopener">${esc(t.titulo)}<span class="sr"> (abre em nova aba)</span></a>`
+      : esc(t.titulo);
+    const data = dataBR(t.data);
+    return `<article class="${classe}">${capa(t)}<div>` +
+      `<p class="meta"><span class="veic">${esc(t.veiculo)}</span>${data ? `<time datetime="${esc(t.data)}">${esc(data)}</time>` : ""}</p>` +
+      `<h3>${titulo}</h3>` +
+      (t.linhaFina ? `<p class="fina">${esc(t.linhaFina)}</p>` : "") +
+      (t.nota ? `<p class="nota">${esc(t.nota)}</p>` : "") +
+      `</div></article>`;
+  };
+  const ligaImagens = (raiz) => {
+    raiz.querySelectorAll(".capa img").forEach((img) => {
+      const falha = () => { img.closest(".capa").classList.add("sem-imagem"); img.remove(); };
+      if (img.complete && img.naturalWidth === 0) falha();
+      else img.addEventListener("error", falha, { once: true });
+    });
+  };
+
+  /* ---------- destaques ---------- */
+  const destaques = (itens) => {
+    const d = itens.filter((t) => t.destaque === true);
+    if (!d.length) { $("#destaques").hidden = true; return; }
+    const [p, ...resto] = d;
+    const caixa = $("#lista-destaques");
+    caixa.innerHTML = cartao(p, "cartao principal") +
+      (resto.length ? `<div class="secundarios">${resto.map((t) => cartao(t, "cartao")).join("")}</div>` : "");
+    ligaImagens(caixa);
+  };
+
+  /* ---------- arquivo com filtros ---------- */
+  const POR_VEZ = 12;
+  const estado = { tipo: "todos", limite: POR_VEZ };
+  let ordenados = [];
+
+  const filtros = () => {
+    const n = { todos: ordenados.length };
+    ordenados.forEach((t) => { n[t.tipo] = (n[t.tipo] || 0) + 1; });
+    const chaves = ["todos", ...Object.keys(TIPOS)].filter((k) => n[k]);
+    $("#filtros").innerHTML = chaves.length > 2 || (chaves.length === 2 && n.todos !== n[chaves[1]])
+      ? chaves.map((k) => `<button type="button" class="chip" data-tipo="${k}" aria-pressed="${k === estado.tipo}">${k === "todos" ? "Todos" : TIPOS[k].filtro} <span>${n[k]}</span></button>`).join("")
+      : "";
+  };
+  const grade = (animar) => {
+    const lista = estado.tipo === "todos" ? ordenados : ordenados.filter((t) => t.tipo === estado.tipo);
+    const vis = lista.slice(0, estado.limite);
+    const g = $("#grade");
+    g.innerHTML = vis.map((t) => cartao(t, "cartao")).join("");
+    g.classList.remove("anima");
+    if (animar) { void g.offsetWidth; g.classList.add("anima"); }
+    ligaImagens(g);
+    const resto = lista.length - vis.length;
+    const btn = $("#mais");
+    btn.hidden = resto <= 0;
+    btn.textContent = resto === 1 ? "Ver mais 1 trabalho" : resto <= POR_VEZ ? `Ver mais ${resto} trabalhos` : `Ver mais ${POR_VEZ} de ${resto} trabalhos`;
+    $("#status").textContent = `Mostrando ${vis.length} de ${lista.length} trabalhos`;
+  };
+
+  /* ---------- sobre e contato ---------- */
+  const sobre = () => {
+    $("#bio").innerHTML = (P.bio || []).map((p) => `<p>${esc(p)}</p>`).join("");
+    $("#trajetoria").innerHTML = (P.trajetoria || []).map((i) =>
+      `<li><span class="per">${esc(i.periodo)}</span><div><p class="lugar">${esc(i.lugar)}</p>` +
+      (i.cargo ? `<p class="cargo">${esc(i.cargo)}</p>` : "") +
+      (i.descricao ? `<p class="desc">${esc(i.descricao)}</p>` : "") + `</div></li>`).join("");
+    if (P.formacao) { $("#formacao-texto").textContent = P.formacao; $("#formacao").hidden = false; }
+  };
+  const contato = () => {
+    $("#frase").textContent = P.fraseContato || "";
+    const em = $("#email-grande");
+    const c = contatos();
+    if (emailOk(P.email)) { em.href = "mailto:" + P.email.trim(); em.textContent = P.email.trim(); }
+    else em.hidden = true;
+    const extras = c.filter((x) => x.ico !== "mail").map((x) => linkContato(x, "botao")).join("");
+    $("#botoes").innerHTML = (emailOk(P.email) ? `<button type="button" class="botao" id="copiar">${ico("copiar")}<span>Copiar e-mail</span></button>` : "") + extras;
+    const btn = $("#copiar");
+    if (btn) btn.addEventListener("click", async () => {
+      const rot = btn.querySelector("span");
+      try { await navigator.clipboard.writeText(P.email.trim()); rot.textContent = "E-mail copiado"; }
+      catch (e) {
+        const r = document.createRange(); r.selectNodeContents(em);
+        const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+        rot.textContent = "Selecionado: use Ctrl+C";
+      }
+      setTimeout(() => { rot.textContent = "Copiar e-mail"; }, 2600);
+    });
+  };
+
+  /* ---------- início ---------- */
+  $("#ano").textContent = new Date().getFullYear();
+  if (!P || !L) {
+    mostraErro("O conteúdo não carregou. Confira o arquivo conteudo.js: quase sempre é uma vírgula ou aspas faltando no último trecho editado.");
+  } else {
+    const itens = L.filter((t) => t && t.titulo).map((t, i) => ({ ...t, tipo: TIPOS[norm(t.tipo)] ? norm(t.tipo) : "texto", _i: i }));
+    ordenados = [...itens].sort((a, b) => String(b.data || "").localeCompare(String(a.data || "")) || a._i - b._i);
+    const etapas = [abertura, () => destaques(itens), () => { filtros(); grade(false); }, sobre, contato];
+    etapas.forEach((f) => { try { f(); } catch (e) { console.error(e); } });
+
+    $("#filtros").addEventListener("click", (ev) => {
+      const b = ev.target.closest(".chip");
+      if (!b || b.dataset.tipo === estado.tipo) return;
+      estado.tipo = b.dataset.tipo;
+      estado.limite = POR_VEZ;
+      document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", String(c === b)));
+      grade(true);
+    });
+    $("#mais").addEventListener("click", () => { estado.limite += POR_VEZ; grade(false); });
+  }
+}
+</script>
+</body>
+</html>
